@@ -1,0 +1,4 @@
+Nearest Neighbor TSP Route:
+Delhi -> Jaipur -> Lucknow -> Kolkata -> Hyderabad -> Bangalore -> Chennai -> Pune -> Mumbai -> Ahmedabad
+Total Distance: 7096 km
+Fare: Rs 78056

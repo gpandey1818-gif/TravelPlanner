@@ -1,0 +1,5 @@
+TSP (Nearest Neighbor) Route from Delhi:
+Delhi -> Jaipur -> Lucknow -> Kolkata -> Hyderabad -> Bangalore -> Chennai -> Pune -> Mumbai -> Ahmedabad -> Delhi
+Total Distance: 7096 km
+Estimated round-trip fare: Rs 78056
+Payment Method: pà@

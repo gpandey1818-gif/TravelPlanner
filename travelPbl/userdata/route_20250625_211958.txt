@@ -1,0 +1,3 @@
+Shortest Distance from Delhi to Bangalore is 1680 km
+Estimated fare: Rs 18480
+Route: Delhi -> Jaipur -> Hyderabad -> Bangalore

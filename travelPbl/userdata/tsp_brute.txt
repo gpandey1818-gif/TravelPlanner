@@ -1,0 +1,4 @@
+TSP (Brute Force) Route from Hyderabad:
+Hyderabad -> Chennai -> Bangalore -> Pune -> Mumbai -> Ahmedabad -> Jaipur -> Delhi -> Lucknow -> Kolkata -> Hyderabad
+Total Distance: 6485 km
+Estimated round-trip fare: Rs 71335

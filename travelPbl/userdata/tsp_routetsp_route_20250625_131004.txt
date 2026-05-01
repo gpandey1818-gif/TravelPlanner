@@ -1,0 +1,4 @@
+Optimal TSP Route:
+Delhi -> Jaipur -> Ahmedabad -> Mumbai -> Pune -> Bangalore -> Chennai -> Hyderabad -> Kolkata -> Lucknow -> Delhi
+Total Distance: 6485 km
+Fare: Rs 71335
